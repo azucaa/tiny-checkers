@@ -29,7 +29,8 @@ falls back to the next legal move instead of dying.
 
 ## Local results
 
-On the kit's practice trial 0 the engine finished all 24 games:
-10 wins, 9 draws, 5 losses, using about 130 of the 360 seconds of
-trial clock. The ladder starts it against depth-8 (rated 1235) and
-adapts each next level to its results.
+On the kit's practice trials the engine finished all 24 games both
+times: trial 0 scored 10 wins, 9 draws, 5 losses and trial 1 scored
+6 wins, 12 draws, 6 losses, each using about 125 of the 360 seconds
+of trial clock. The ladder starts it against depth-8 (rated 1235)
+and adapts each next level to its results.
